@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicios El Espinal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%);
+            font-family: 'Montserrat', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            padding: 2.5rem 1rem 1.5rem 1rem;
+            background: linear-gradient(90deg, #4f8cff 60%, #6dd5ed 100%);
+            color: white;
+            box-shadow: 0 4px 16px rgba(79,140,255,0.13);
+            border-bottom-left-radius: 2rem;
+            border-bottom-right-radius: 2rem;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        header p {
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin: 0;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2.5rem;
+            padding: 2.5rem 1rem 2rem 1rem;
+        }
+        .card {
+            background: linear-gradient(135deg, #ffffff 70%, #e3f0ff 100%);
+            border-radius: 1.2rem;
+            box-shadow: 0 8px 32px rgba(79,140,255,0.13);
+            width: 340px;
+            max-width: 95vw;
+            padding: 2.2rem 1.7rem 1.7rem 1.7rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.25s, box-shadow 0.25s;
+            position: relative;
+            overflow: hidden;
+        }
+        .card:hover {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 16px 40px rgba(79,140,255,0.18);
+        }
+        .card svg {
+            width: 48px;
+            height: 48px;
+            margin-bottom: 1rem;
+            opacity: 0.85;
+        }
+        .card h2 {
+            font-size: 1.25rem;
+            color: #2563eb;
+            margin-bottom: 0.7rem;
+            text-align: center;
+            font-weight: 700;
+        }
+        .card p {
+            font-size: 1rem;
+            color: #444;
+            margin-bottom: 1.2rem;
+            text-align: center;
+        }
+        .card button {
+            background: linear-gradient(90deg, #4f8cff 60%, #6dd5ed 100%);
+            color: white;
+            border: none;
+            border-radius: 0.7rem;
+            padding: 0.8rem 2rem;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(79,140,255,0.13);
+            transition: background 0.2s, transform 0.2s;
+            letter-spacing: 1px;
+        }
+        .card button:hover {
+            background: linear-gradient(90deg, #2563eb 60%, #4f8cff 100%);
+            transform: scale(1.07);
+        }
+        footer {
+            text-align: center;
+            padding: 2rem 1rem 1.5rem 1rem;
+            background: linear-gradient(90deg, #4f8cff 60%, #6dd5ed 100%);
+            color: white;
+            font-size: 1rem;
+            border-top-left-radius: 2rem;
+            border-top-right-radius: 2rem;
+            margin-top: 2rem;
+            box-shadow: 0 -4px 16px rgba(79,140,255,0.13);
+        }
+        @media (max-width: 900px) {
+            .container {
+                gap: 1.2rem;
+                padding: 1.2rem;
+            }
+            .card {
+                width: 98vw;
+                margin-bottom: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ejercicios El Espinal</h1>
+        <p>Soluciones interactivas para problemas cotidianos</p>
+    </header>
+    <div class="container">
+        <div class="card">
+            <!-- Cultivo de arroz -->
+            <svg fill="none" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#c2e9fb"/><path d="M24 34c-6-8-8-14-8-18a8 8 0 0116 0c0 4-2 10-8 18z" fill="#4f8cff"/><path d="M24 34c-4-6-6-10-6-13a6 6 0 1112 0c0 3-2 7-6 13z" fill="#6dd5ed"/></svg>
+            <h2>Punto 1: Cultivo de arroz</h2>
+            <p>Calcula el rendimiento y destaca el cultivo según hectáreas y toneladas por hectárea.</p>
+            <button onclick="ejecutar('punto1.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Descuento en tienda -->
+            <svg fill="none" viewBox="0 0 48 48"><rect x="8" y="14" width="32" height="20" rx="6" fill="#4f8cff"/><circle cx="16" cy="24" r="3" fill="#fff"/><circle cx="32" cy="24" r="3" fill="#fff"/><rect x="20" y="20" width="8" height="8" rx="2" fill="#6dd5ed"/></svg>
+            <h2>Punto 2: Descuento en tienda</h2>
+            <p>Calcula el valor final de una compra con descuentos por monto y pago en efectivo.</p>
+            <button onclick="ejecutar('punto2.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Beca universitaria -->
+            <svg fill="none" viewBox="0 0 48 48"><rect x="8" y="18" width="32" height="12" rx="6" fill="#6dd5ed"/><rect x="16" y="12" width="16" height="8" rx="4" fill="#4f8cff"/><rect x="20" y="32" width="8" height="4" rx="2" fill="#4f8cff"/></svg>
+            <h2>Punto 3: Beca universitaria</h2>
+            <p>Determina si obtienes beca total, parcial o ninguna según promedio y estrato.</p>
+            <button onclick="ejecutar('punto3.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Pasaje de transporte -->
+            <svg fill="none" viewBox="0 0 48 48"><rect x="10" y="18" width="28" height="12" rx="6" fill="#4f8cff"/><circle cx="16" cy="30" r="3" fill="#fff"/><circle cx="32" cy="30" r="3" fill="#fff"/><rect x="20" y="14" width="8" height="4" rx="2" fill="#6dd5ed"/></svg>
+            <h2>Punto 4: Pasaje de transporte</h2>
+            <p>Calcula el valor total del pasaje según tipo de pasajero y cantidad de viajes.</p>
+            <button onclick="ejecutar('punto4.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Entrada a evento cultural -->
+            <svg fill="none" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="18" ry="10" fill="#6dd5ed"/><rect x="14" y="18" width="20" height="12" rx="6" fill="#4f8cff"/><rect x="20" y="22" width="8" height="4" rx="2" fill="#fff"/></svg>
+            <h2>Punto 5: Entrada a evento cultural</h2>
+            <p>Determina el precio de la entrada según tipo de persona y si es preventa.</p>
+            <button onclick="ejecutar('punto5.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Impuesto predial -->
+            <svg fill="none" viewBox="0 0 48 48"><rect x="12" y="20" width="24" height="12" rx="6" fill="#4f8cff"/><rect x="18" y="14" width="12" height="6" rx="3" fill="#6dd5ed"/><rect x="20" y="32" width="8" height="4" rx="2" fill="#6dd5ed"/></svg>
+            <h2>Punto 6: Impuesto predial</h2>
+            <p>Calcula el impuesto predial de una vivienda según valor catastral y zona.</p>
+            <button onclick="ejecutar('punto6.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Pruebas Saber 11 -->
+            <svg fill="none" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="#6dd5ed"/><rect x="16" y="16" width="16" height="16" rx="8" fill="#4f8cff"/><rect x="22" y="22" width="4" height="4" rx="2" fill="#fff"/></svg>
+            <h2>Punto 7: Pruebas Saber 11</h2>
+            <p>Clasifica el puntaje global y recomienda beca según resultados en matemáticas y lectura crítica.</p>
+            <button onclick="ejecutar('punto7.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Venta de mango -->
+            <svg fill="none" viewBox="0 0 48 48"><ellipse cx="24" cy="28" rx="14" ry="10" fill="#ffe066"/><ellipse cx="24" cy="20" rx="8" ry="6" fill="#ffd700"/><rect x="22" y="10" width="4" height="8" rx="2" fill="#8bc34a"/></svg>
+            <h2>Punto 8: Venta de mango</h2>
+            <p>Calcula el valor total de la venta de mango según cantidad, tipo de comprador y método de pago.</p>
+            <button onclick="ejecutar('punto8.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Tarifa de energía eléctrica -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="14" y="18" width="20" height="12" rx="6" fill="#4f8cff"/>
+                <polygon points="24,10 28,24 20,24" fill="#ffe066"/>
+                <rect x="22" y="30" width="4" height="8" rx="2" fill="#6dd5ed"/>
+            </svg>
+            <h2>Punto 9: Tarifa de energía eléctrica</h2>
+            <p>Calcula el valor a pagar según consumo mensual y estrato, aplicando subsidio si corresponde.</p>
+            <button onclick="ejecutar('punto9.js')">Ejecutar</button>
+        </div>
+        <!-- Título para la sección de ciclos -->
+        <div style="width:100%;text-align:center;margin:2.5rem 0 1.5rem 0;">
+            <h2 style="font-size:2rem;color:#2563eb;font-weight:700;letter-spacing:1px;">Ejercicios de Ciclos</h2>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Mayor y promedio de edades -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="22" fill="#4f8cff"/>
+                <path d="M12 24a12 12 0 0124 0" stroke="#6dd5ed" stroke-width="4" fill="none"/>
+                <path d="M24 12v8m0 8v8" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <h2>Ciclos: Mayor y promedio de edades</h2>
+            <p>Ingresa varias edades y calcula el mayor y el promedio usando ciclos.</p>
+            <button onclick="ejecutar('trabajo.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Producción diaria de arroz -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="8" y="18" width="32" height="12" rx="6" fill="#6dd5ed"/>
+                <rect x="16" y="12" width="16" height="8" rx="4" fill="#4f8cff"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#4f8cff"/>
+            </svg>
+            <h2>Ciclos: Producción diaria de arroz (30 días)</h2>
+            <p>Registra la producción diaria de arroz durante 30 días y muestra el total y el promedio diario.</p>
+            <button onclick="ejecutar('punto10.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de ventas en tienda de abarrotes -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="10" y="18" width="28" height="12" rx="6" fill="#4f8cff"/>
+                <rect x="18" y="14" width="12" height="6" rx="3" fill="#6dd5ed"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#6dd5ed"/>
+                <circle cx="24" cy="24" r="6" fill="#fff"/>
+            </svg>
+            <h2>Ciclos: Registro de ventas en tienda de abarrotes</h2>
+            <p>Registra 20 ventas, calcula el total vendido, el número de ventas mayores a $50.000 y el promedio por venta.</p>
+            <button onclick="ejecutar('punto11.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Notas de 25 estudiantes -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="8" y="18" width="32" height="12" rx="6" fill="#6dd5ed"/>
+                <circle cx="24" cy="24" r="8" fill="#4f8cff"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#4f8cff"/>
+            </svg>
+            <h2>Ciclos: Notas de 25 estudiantes</h2>
+            <p>Ingresa las notas de 25 estudiantes, muestra el promedio general, cuántos aprobaron y cuántos perdieron.</p>
+            <button onclick="ejecutar('punto12.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de pasajeros en 15 viajes -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="10" y="18" width="28" height="12" rx="6" fill="#6dd5ed"/>
+                <rect x="18" y="14" width="12" height="6" rx="3" fill="#4f8cff"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#4f8cff"/>
+                <circle cx="24" cy="24" r="6" fill="#fff"/>
+            </svg>
+            <h2>Ciclos: Registro de pasajeros in 15 viajes</h2>
+            <p>Registra los pasajeros de 15 viajes, muestra el total, el promedio por viaje y cuántos viajes tuvieron más de 40 pasajeros.</p>
+            <button onclick="ejecutar('punto13.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de goles en 10 partidos -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="8" y="18" width="32" height="12" rx="6" fill="#4f8cff"/>
+                <circle cx="24" cy="24" r="8" fill="#6dd5ed"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#2563eb"/>
+                <text x="24" y="28" text-anchor="middle" font-size="14" fill="#2563eb" font-family="Montserrat" font-weight="bold">⚽</text>
+            </svg>
+            <h2>Ciclos: Registro de goles en 10 partidos</h2>
+            <p>Registra los goles anotados por un equipo in 10 partidos, muestra el total, el promedio y cuántos partidos superaron los 3 goles.</p>
+            <button onclick="ejecutar('punto14.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Producción de maíz en 12 parcelas -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <ellipse cx="24" cy="28" rx="14" ry="10" fill="#ffe066"/>
+                <rect x="16" y="12" width="16" height="8" rx="4" fill="#4f8cff"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#6dd5ed"/>
+            </svg>
+            <h2>Ciclos: Producción de maíz en 12 parcelas</h2>
+            <p>Registra la producción en toneladas de 12 parcelas, muestra el total, el promedio y cuántas produjeron más de 5 toneladas.</p>
+            <button onclick="ejecutar('punto15.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de productos vendidos en supermercado -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="8" y="18" width="32" height="12" rx="6" fill="#4f8cff"/>
+                <rect x="16" y="12" width="16" height="8" rx="4" fill="#6dd5ed"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#2563eb"/>
+                <circle cx="24" cy="24" r="8" fill="#fff"/>
+            </svg>
+            <h2>Ciclos: Registro de productos vendidos en supermercado</h2>
+            <p>Registra 50 productos vendidos, muestra el total de ingresos, el promedio por producto y cuántos costaron más de $10.000.</p>
+            <button onclick="ejecutar('punto16.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de edad de 30 estudiantes -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="8" y="18" width="32" height="12" rx="6" fill="#6dd5ed"/>
+                <circle cx="24" cy="24" r="8" fill="#4f8cff"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#2563eb"/>
+            </svg>
+            <h2>Ciclos: Registro de edad de 30 estudiantes</h2>
+            <p>Ingresa la edad de 30 estudiantes, muestra el promedio, el total y cuántos son mayores de edad.</p>
+            <button onclick="ejecutar('punto17.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de tanques de gasolina vendidos -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="10" y="18" width="28" height="12" rx="6" fill="#6dd5ed"/>
+                <rect x="18" y="14" width="12" height="6" rx="3" fill="#4f8cff"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#2563eb"/>
+                <circle cx="24" cy="24" r="8" fill="#fff"/>
+            </svg>
+            <h2>Ciclos: Registro de tanques de gasolina vendidos</h2>
+            <p>Registra 20 tanques de gasolina vendidos, muestra el total de galones, el promedio y cuántas ventas superaron los 10 galones.</p>
+            <button onclick="ejecutar('punto18.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de ventas en tienda de ropa -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="10" y="18" width="28" height="12" rx="6" fill="#4f8cff"/>
+                <rect x="18" y="14" width="12" height="6" rx="3" fill="#6dd5ed"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#2563eb"/>
+                <circle cx="24" cy="24" r="8" fill="#fff"/>
+            </svg>
+            <h2>Ciclos: Registro de ventas en tienda de ropa</h2>
+            <p>Registra 15 ventas, muestra el total vendido, el promedio y cuántas ventas fueron mayores a $100.000.</p>
+            <button onclick="ejecutar('punto19.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Créditos otorgados en banco -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="8" y="18" width="32" height="12" rx="6" fill="#6dd5ed"/>
+                <rect x="16" y="12" width="16" height="8" rx="4" fill="#4f8cff"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#2563eb"/>
+                <circle cx="24" cy="24" r="8" fill="#fff"/>
+            </svg>
+            <h2>Ciclos: Créditos otorgados en banco</h2>
+            <p>Registra 12 créditos otorgados, muestra el monto total, el promedio y cuántos fueron mayores a $20.000.000.</p>
+            <button onclick="ejecutar('punto20.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Producción de papaya en 10 lotes -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <ellipse cx="24" cy="28" rx="14" ry="10" fill="#ffd700"/>
+                <rect x="16" y="12" width="16" height="8" rx="4" fill="#6dd5ed"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#4f8cff"/>
+            </svg>
+            <h2>Ciclos: Producción de papaya en 10 lotes</h2>
+            <p>Registra la producción de 10 lotes, muestra el total, el promedio y cuántos superaron 8 toneladas.</p>
+            <button onclick="ejecutar('punto21.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de tiempos en torneo de ciclismo -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="20" fill="#6dd5ed"/>
+                <rect x="14" y="18" width="20" height="12" rx="6" fill="#4f8cff"/>
+                <text x="24" y="28" text-anchor="middle" font-size="18" fill="#2563eb" font-family="Montserrat" font-weight="bold">🚴</text>
+            </svg>
+            <h2>Ciclos: Registro de tiempos en torneo de ciclismo</h2>
+            <p>Registra el tiempo de 20 corredores, muestra el promedio, el menor tiempo y cuántos estuvieron por debajo del promedio.</p>
+            <button onclick="ejecutar('punto22.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Venta de panes en panadería (7 días) -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <ellipse cx="24" cy="28" rx="14" ry="10" fill="#ffe066"/>
+                <rect x="16" y="12" width="16" height="8" rx="4" fill="#6dd5ed"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#4f8cff"/>
+                <text x="24" y="28" text-anchor="middle" font-size="18" fill="#2563eb" font-family="Montserrat" font-weight="bold">🍞</text>
+            </svg>
+            <h2>Ciclos: Venta de panes en panadería (7 días)</h2>
+            <p>Registra la venta de 100 panes diarios durante 7 días, muestra el total y el promedio diario.</p>
+            <button onclick="ejecutar('punto23.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de sueldos en empresa -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="8" y="18" width="32" height="12" rx="6" fill="#4f8cff"/>
+                <rect x="16" y="12" width="16" height="8" rx="4" fill="#ffd700"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#2563eb"/>
+                <circle cx="24" cy="24" r="8" fill="#fff"/>
+            </svg>
+            <h2>Ciclos: Registro de sueldos en empresa</h2>
+            <p>Registra los sueldos de 15 empleados, muestra el total de la nómina, el promedio y cuántos ganan más de $2.000.000.</p>
+            <button onclick="ejecutar('punto24.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Producción semanal de plátano en 8 parcelas -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <ellipse cx="24" cy="28" rx="14" ry="10" fill="#ffe066"/>
+                <rect x="16" y="12" width="16" height="8" rx="4" fill="#8bc34a"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#2563eb"/>
+            </svg>
+            <h2>Ciclos: Producción semanal de plátano en 8 parcelas</h2>
+            <p>Registra la producción semanal de 8 parcelas, muestra el total, el promedio y cuántas superan las 2 toneladas.</p>
+            <button onclick="ejecutar('punto25.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de ventas de celulares en tienda de tecnología -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="14" y="12" width="20" height="24" rx="4" fill="#4f8cff"/>
+                <rect x="20" y="34" width="8" height="4" rx="2" fill="#2563eb"/>
+                <circle cx="24" cy="36" r="2" fill="#fff"/>
+            </svg>
+            <h2>Ciclos: Registro de ventas de celulares en tienda de tecnología</h2>
+            <p>Registra 10 ventas de celulares, muestra el total, el promedio y cuántos costaron más de $1.000.000.</p>
+            <button onclick="ejecutar('punto26.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de promedios de 20 estudiantes -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="8" y="18" width="32" height="12" rx="6" fill="#6dd5ed"/>
+                <circle cx="24" cy="24" r="8" fill="#4f8cff"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#2563eb"/>
+            </svg>
+            <h2>Ciclos: Registro de promedios de 20 estudiantes</h2>
+            <p>Registra los promedios de 20 estudiantes, muestra el promedio general, cuántos superaron 4.0 y cuántos estuvieron por debajo de 3.0.</p>
+            <button onclick="ejecutar('punto27.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Registro de ventas de libros en librería -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <rect x="12" y="14" width="24" height="20" rx="4" fill="#6dd5ed"/>
+                <rect x="18" y="18" width="12" height="12" rx="2" fill="#4f8cff"/>
+                <rect x="22" y="32" width="4" height="4" rx="2" fill="#2563eb"/>
+            </svg>
+            <h2>Ciclos: Registro de ventas de libros en librería</h2>
+            <p>Registra la venta de 25 libros, muestra el total, el promedio y cuántos costaron más de $50.000.</p>
+            <button onclick="ejecutar('punto28.js')">Ejecutar</button>
+        </div>
+        <div class="card">
+            <!-- Ejercicio de ciclos: Producción de yuca en 10 parcelas -->
+            <svg fill="none" viewBox="0 0 48 48">
+                <ellipse cx="24" cy="28" rx="14" ry="10" fill="#c2e9fb"/>
+                <rect x="16" y="12" width="16" height="8" rx="4" fill="#8bc34a"/>
+                <rect x="20" y="32" width="8" height="4" rx="2" fill="#4f8cff"/>
+            </svg>
+            <h2>Ciclos: Producción de yuca en 10 parcelas</h2>
+            <p>Registra la producción de 10 parcelas, muestra el total, el promedio y cuántas superaron 6 toneladas.</p>
+            <button onclick="ejecutar('punto29.js')">Ejecutar</button>
+        </div>
+    </div>
+    <footer>
+        &copy; 2025 Ejercicios El Espinal
+    </footer>
+    <script>
+        function ejecutar(script) {
+            var s = document.createElement('script');
+            s.src = script;
+            document.body.appendChild(s);
+        }
+    </script>
+</body>
+</html>
